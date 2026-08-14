@@ -16,7 +16,7 @@ exclude = ["target-images/*", "*.svg"]
 # Pinned to an exact version on purpose: this crate mirrors plotters' own
 # element/series extension pattern, so any API drift must be caught explicitly
 # by bumping this pin, not absorbed silently by a caret range. See README.
-plotters = "=0.3.7"
+plotters = { version = "=0.3.7", default-features = false }
 # The low-level backend traits (BackendCoord, DrawingBackend, DrawingErrorKind)
 # that custom elements are written against. plotters itself builds on this exact
 # companion crate; we pin it to the matching version.
